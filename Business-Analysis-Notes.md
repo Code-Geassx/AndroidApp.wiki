@@ -159,12 +159,6 @@ baseline that the beam deﬁnes. Major new projects should have both a complete 
 scope statement in that project's requirements documentation, rather than creating a separate vision and scope document.
 
 
-
-
-
-
-
-
-
-
 # My Business Analysis
+
+I'll focus on identifying the business needs and determining solutions to the business problems by using the knowledge acquired from the readings. My plan comes in the form of a mobile app. Having an extra system for interacting with clients will prove useful for the expansion of the company. Right now, the business has great exposure and a good client base. However, the business is still local. Creating an application will further facilitate customer interaction and future-proof the company.    
