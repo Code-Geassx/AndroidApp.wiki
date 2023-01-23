@@ -83,7 +83,7 @@ requirements needs, questions, and concerns.
 * Work with customers when they change their minds about requirements and priorities, and help record those changes.
 Work with the rest of the team to determine the impact of changes in iteration contents and release plans.
 
-# Creating a collaborative team
+## Creating a collaborative team
 
 
 The business analyst has the major responsibility for forging a collaborative relationship among the user representatives
@@ -130,18 +130,35 @@ of future releases will be fuzzier the farther out you look. The team's goal is 
 development or enhancement project as a deﬁned subset of the strategic vision for the product.
 
 ### Conflicting business requirements
-The project's decision makers shouldn't expect the software team to resolve conﬂicts among various
-stakeholders. As more constitu.e11cies with diverse interests climb aboard scope will grow. Uncontrolled scope
-creep, in which stakeholders oversmff the new system in an attempt to satisfy every intered can cause the
-project to topple tmcler its own weight. A Bit can help by mfacing potential areas of-zonilict and differing
-asstunptiuns, flagging conﬂicting business objectives, noting when requested features don‘t achieve those
-objectives, and facilitating conﬂict resolution. Resolving such issues is often a political and power struggle,
-which lies outside the scope ofthis book.
+The project's decision-makers shouldn't expect the software team to resolve conﬂicts among various
+stakeholders. As more constituencies with diverse interests climb aboard scope will grow. Uncontrolled scope
+creep, in which stakeholders overstuff the new system in an attempt to satisfy every interest can cause the
+project to topple under its own weight. A BA can help by surfacing potential areas of conflict and differing
+assumptions, flagging conﬂicting business objectives, noting when requested features don‘t achieve those
+objectives, and facilitating conﬂict resolution. 
 Long-duration projects often experience a change in decision makers partway through. If this happens to you.
 immediately revisit the baselined business requirements with the new decision makers. They need to be aware
 of the existing business requirements, which they might want to modify. If so, the project manager will have
-to adjust budgets, schedules, and resources, while the Bkrnight need to work with stakeholders to update user
-and fl.u1cl:iona.l requirements and reset their priorities.
+to adjust budgets, schedules, and resources, while the BA might need to work with stakeholders to update user
+and functional requirements and reset their priorities.
+
+
+### Vision and scope document
+The vision and scope document collects the business requirements into a single deliverable that sets the stage for the
+subsequent development work. Some organizations create a project charter or a business case document that
+serves a similar purpose. Organizations that build commercial software oﬁen create a market [or marketing] requirements
+document (MED). An MRD might go into more detail about the target market segments and the issues that pertain to
+commercial success.
+The owner of the vision and scope document is the project's executive sponsor funding authority or someone in a similar
+role. A business analyst can work with this individual to articulate the business requirements and write the vision and scope
+document. Input to the business requirement: should come from people who have a clear sense of why they are undertaking
+the project. These individuals might include the customer or development organization's senior management, a product
+visionary, a product manager, a subject matter expert. or members of the marketing department.
+The vision and scope document only deﬁncsdm scape at a high level; the scope details are represented by each release
+baseline that the beam deﬁnes. Major new projects should have both a complete vision and scope document and an SR5. Each iteration, release, or enhancement project for an evolving product can include its own
+scope statement in that project's requirements documentation, rather than creating a separate vision and scope document.
+
+
 
 
 
