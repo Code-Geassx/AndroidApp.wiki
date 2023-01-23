@@ -83,7 +83,7 @@ requirements needs, questions, and concerns.
 * Work with customers when they change their minds about requirements and priorities, and help record those changes.
 Work with the rest of the team to determine the impact of changes in iteration contents and release plans.
 
-## Creating a collaborative team
+### Creating a collaborative team
 
 
 The business analyst has the major responsibility for forging a collaborative relationship among the user representatives
