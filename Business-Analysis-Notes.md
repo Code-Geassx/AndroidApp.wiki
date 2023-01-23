@@ -3,7 +3,7 @@ BRS in the context of software engineering or the software development life cycl
 
 # Reading Notes
 
-## Business Analyst
+## Ch.4 The Business Analyst
 ### The business analyst role
 The business analyst is the individual who has the primary responsibility to
 elicit, analyze, document, and validate the needs of the project stakeholders.
@@ -93,6 +93,58 @@ requirements agreement that leads to a win-win-win outcome in the following ways
 * Customers are delighted with the product.
 * The developing organization is happy with the business outcomes.
 * All team members are proud of the good work they did on a challenging and rewarding project.
+
+## Ch.5 Establishing the business requirements
+### Defining business requirements
+
+‘Business requirements" refers to a set of information that, in the aggregate, describes a need that leads to one
+or more projects to deliver a solution and the desired ultimate business outcomes. Business opportunities,
+business objectives, success metrics, and a vision statement make up the business requirements.
+Business requirements issues must be resolved before the functional and nonflmctione] requirements
+can be fully speciﬁed. A statement of the project's scope and limitations helps greatly with discussions of
+proposed features and target releases. The business requirements provide a reference for making decisions
+about proposed requirement changes and enhancements.
+
+### Identifying desired business benefits
+The business beneﬁt has to represent a true value for the project's sponsors and to the product's customers. For
+example, simply merging two systems into one is not a reasonable business objective. Customers don’t care
+if they are using an application that involves 1, 5, or even 10 systems. They care about issues like increasing
+revenue and decreasing costs Merging two systems might be part of the solution, but it is rarely the true
+business objective. Regulatory and legal compliance projects also have clear business objectives. Often the
+objectives are phrased as risk avoidance, possibly to avoid getting sued or being put out of business.
+
+### Product vision and project scope
+Two core elements of the business requirements are the vision and the scope. The product vision succinctly
+describes the ultimate product that will achieve the business objectives. This product could serve as the
+complete solution for the business requirements or as just part of the solution. The vision describes
+what the product is about and what it ultimately could become. lt provides the context for making decisions
+throughout the product's life, and it aligns all stakeholders in a common direction. The project scope identiﬁes
+what portion of the ultimate product vision the current project or development iteration will address. The
+statement of scope draws the boundary between what's in and what's out for this project.
+The vision applies to the product as a whole. The vision should change relatively slowly as a product's strategic
+positioning or a company's business objectives evolve over time. The scope pertains to a speciﬁc project or
+iteration that will implement the next increment of the product's functionality, as shown in 
+Scope is more dynamic than vision because the stakeholders adjust the contents of each release within its
+schedule, budget, resource, and quality constraints. Scope for the current release should be clear, but the scope
+of future releases will be fuzzier the farther out you look. The team's goal is to manage the scope of a speciﬁc
+development or enhancement project as a deﬁned subset of the strategic vision for the product.
+
+### Conflicting business requirements
+The project's decision makers shouldn't expect the software team to resolve conﬂicts among various
+stakeholders. As more constitu.e11cies with diverse interests climb aboard scope will grow. Uncontrolled scope
+creep, in which stakeholders oversmff the new system in an attempt to satisfy every intered can cause the
+project to topple tmcler its own weight. A Bit can help by mfacing potential areas of-zonilict and differing
+asstunptiuns, flagging conﬂicting business objectives, noting when requested features don‘t achieve those
+objectives, and facilitating conﬂict resolution. Resolving such issues is often a political and power struggle,
+which lies outside the scope ofthis book.
+Long-duration projects often experience a change in decision makers partway through. If this happens to you.
+immediately revisit the baselined business requirements with the new decision makers. They need to be aware
+of the existing business requirements, which they might want to modify. If so, the project manager will have
+to adjust budgets, schedules, and resources, while the Bkrnight need to work with stakeholders to update user
+and fl.u1cl:iona.l requirements and reset their priorities.
+
+
+
 
 
 
