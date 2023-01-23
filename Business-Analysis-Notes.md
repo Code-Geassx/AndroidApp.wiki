@@ -75,7 +75,7 @@ stakeholder thought of. Understanding the industry domain can be particularly he
 ### The analyst role on agile projects
 * Deﬁne lightweight, flexible requirements process and adapt it as the project warrants.
 * Ensure that requirements documentation is at the right level: not too little and not too much.
-* Help determine the best approach to document the l!IrCklO5,il'l€l\1dl11B whether stewards or more Fomlal tools are most
+* Help determine the best approach to document the backlog, including whether story cards or more formal tools are most
 appropriate.
 * Apply facilitation and leadership skills to ensure that stakeholders are talking to one another frequently about
 requirements needs, questions, and concerns.
@@ -153,7 +153,7 @@ The owner of the vision and scope document is the project's executive sponsor fu
 role. A business analyst can work with this individual to articulate the business requirements and write the vision and scope
 document. Input to the business requirement: should come from people who have a clear sense of why they are undertaking
 the project. These individuals might include the customer or development organization's senior management, a product
-visionary, a product manager, a subject matter expert. or members of the marketing department.
+visionary, a product manager, a subject matter expert, or members of the marketing department.
 The vision and scope document only deﬁncsdm scape at a high level; the scope details are represented by each release
 baseline that the beam deﬁnes. Major new projects should have both a complete vision and scope document and an SR5. Each iteration, release, or enhancement project for an evolving product can include its own
 scope statement in that project's requirements documentation, rather than creating a separate vision and scope document.
@@ -161,4 +161,4 @@ scope statement in that project's requirements documentation, rather than creati
 
 # My Business Analysis
 
-I'll focus on identifying the business needs and determining solutions to the business problems by using the knowledge acquired from the readings. Right now, the business has great exposure and a good client base. However, the business is still local. My plan comes in the form of a mobile app. Having an extra system for interacting with clients will prove useful for the expansion of the company. It will also further facilitate customer interaction and future-proof the company.    
+I'll focus on identifying the business needs and determining solutions to the business problems by using the knowledge acquired from the readings. Right now, the business has great exposure and a good client base. However, the business is still local. My plan comes in the form of a mobile app. Having an extra system for interacting with clients will prove useful for the expansion of the company. It will also further facilitate customer interaction and future-proof the company. I will try my best to perform the analyst's tasks and hone my analyst skills.
