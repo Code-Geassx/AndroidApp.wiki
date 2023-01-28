@@ -3,6 +3,67 @@ BRS in the context of software engineering or the software development life cycl
 
 # Reading Notes
 
+## SWEBOKwiki
+
+### Business or Mission Analysis
+Mission Analysis (MA) is part of the larger set of concept definition activities - the set of systems engineering activities in which the problem space and the needs of the business or enterprise and stakeholders are closely examined. This occurs before any formal definition of the system-of-interest (SoI) is developed but may need to be revisited through the life cycle. In fact, the activities of Concept Definition determine whether the enterprise strategic goals and business needs will be addressed by a new system, a change to an existing system, a service, an operational change, or some other solution. The MA activity focuses on the identification of the primary purpose(s) of the solution (its "mission"), while Stakeholder Needs and Requirements activity explores what capabilities stakeholders desire in accomplishing the mission and may include some detail on the performance of certain aspects of the solution. MA is often performed iteratively with the Stakeholder Needs and Requirements activity to better understand the problem (or opportunity) space, as well as the solution space.
+
+### Purpose and Definition
+The purpose of MA is to understand a mission/market problem or opportunity, analyze the solution space, and initiate the life cycle of a potential solution that could address the problem or take advantage of an opportunity. MA is a type of strategic or operations analysis related to needs, capability gaps, or opportunities and solutions that can be applied to any organization that evolves its strategy for its business objectives.
+
+MA, in some domains called market analysis or business analysis, is the identification, characterization, and assessment of an operational problem or opportunity within an enterprise. The definition of a mission or business function in a problem space frames the solution, both in terms of the direct application to the mission or business function, and in terms of the context for the resulting solution.
+
+MA is used to define needed (or desired) operational actions, not hardware/software functions; that is, it is focused on defining the problem space, not the solution space. MA begins with the business vision and Concept of Operations (ConOps) (IEEE. 1998), and other organization strategic goals and objectives including the mission (or business function). The primary products of MA are Business or Mission Needs, which are supported by preliminary life-cycle concepts—including a preliminary acquisition concept, a preliminary operational concept (OpsCon), a preliminary deployment concept, a preliminary support concept, and a preliminary retirement concept. Business or Mission Needs are then elaborated and formalized into Business or Mission Requirements. The preliminary operational concept includes the operational scenarios for the mission and the context in which the solution will exist.
+
+MA may include mathematical analysis, modeling, simulation, visualization, and other analytical tools to characterize the intended mission and determine how to best achieve the needs/objectives. MA evaluates alternative approaches to determine which best supports the stakeholder needs (among both materiel and non-materiel solution alternatives, also known as product solutions and service/operational solutions). Thus, MA defines the problem space and analyzes the solution space alternatives using quality attribute constraints driven by the enterprise objectives.
+
+## The Business Analysis Process
+### 8-step process framework and key responsibilities
+
+### 1 "Get Oriented"
+* Clarifying your role as the business analyst so that you are sure to create deliverables that meet stakeholder needs. (To better understand the BA role, be sure to check out our free workshop – Quick Start to Success as a Business Analyst.
+* Determining the primary stakeholders to engage in defining the project’s business objectives and scope, as well as any subject matter experts, to be consulted early in the project.
+* Understanding the project history so that you don’t inadvertently repeat work that’s already been done or rehash previously made decisions.
+* Understanding the existing systems and business processes so you have a reasonably clear picture of the current state that needs to change.
+
+### 2 "Discover the Primary Business Objectives"
+* Discovering expectations from your primary stakeholders – essentially discovering the “why” behind the project. (Our BA Essentials Master Class covers 7 different business analysis techniques that can be used as part of this discovery.)
+* Reconciling conflicting expectations so that the business community begins the project with a shared understanding of the business objectives and are not unique to one person’s perspective.
+* Ensuring the business objectives are clear and actionable to provide the project team with momentum and context while defining scope and, later on, the detailed requirements.
+
+### 3 "Define Scope"
+* Defining a solution approach to determine the nature and extent of technology and business process changes to be made as part of implementing the solution to the primary business objectives.
+* Drafting a scope statement and reviewing it with your key business and technology stakeholders until they are prepared to sign-off or buy-in to the document.
+* Confirming the business case to ensure that it still makes sense for your organization to invest in the project.
+
+### 4 "Formulate Your Business Analysis Plan"
+* Choosing the most appropriate types of business analysis deliverables, given the project scope, project methodology, and other key aspects of the project context.
+* Defining the specific list of business analysis deliverables that will completely cover the scope of the project and identifying the stakeholders who will be part of the creation and validation of each deliverable.
+* Identifying the timelines for completing the business analysis deliverables.
+
+### 5 "Define the Detailed Requirements"
+* Eliciting the information necessary to understand what the business community wants from a specific feature or process change.
+* Analyzing the information you’ve discovered and using it to create a first draft of one or more business analysis deliverables containing the detailed requirements for the project.
+* Reviewing and validating each deliverable with appropriate business and technology stakeholders and asking questions to fill in any gaps.
+
+### 6 "Support the Technical Implementation"
+* Reviewing the solution design to ensure it fulfills all of the requirements and looking for opportunities to meet additional business needs without increasing the technical scope of the project.
+* Updating and/or repackaging requirements documentation to make it useful for the technology design and implementation process.
+* Engaging with quality assurance professionals to ensure they understand the business context for the technical requirements. This responsibility may include reviewing test plans and/or test cases to ensure they represent a clear understanding of the functional requirements.
+* Making yourself available to answer questions and help resolve any issues that surface during the technical design, technical implementation, or testing phases of the project.
+* Managing requirements changes to ensure that everyone is working from up-to-date documentation and that appropriate stakeholders are involved in all decisions about change.
+* When appropriate, leading user acceptance testing efforts completed by the business community to ensure that the software implementation meets the needs of business end users.
+
+### 7 "Help the Business Implement the Solution"
+* Analyzing and developing interim and future state business process documentation that articulates exactly what changes need to be made to the business process.
+* Training end users to ensure they understand all process and procedural changes or collaborating with training staff so they can create appropriate training materials and deliver the training.
+* Collaborating with business users to update other organizational assets impacted by the business process and technology changes.
+
+### 8 "Assess Value Created by the Solution"
+* Evaluating the actual progress made against the business objectives for the project to show the extent to which the original objectives have been fulfilled.
+* Communicating the results to the project sponsor, and if appropriate, to the project team and all members of the organization.
+* Suggesting follow-up projects and initiatives to fully realize the intended business objectives of the project or to solve new problems that are discovered while evaluating the impact of this project.
+
 ## Ch.4 The Business Analyst
 ### The business analyst role
 The business analyst is the individual who has the primary responsibility to
